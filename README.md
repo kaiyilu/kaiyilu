@@ -45,6 +45,7 @@ Small, dependency-free reference libraries and interactive field guides document
 
 ### Engineering Notes
 
+- [Demuxing Animated WebP (RFC 9649 ANMF) & Batch-Decoding AVIF in Pure TypeScript Without Crashing iOS Safari](https://dev.to/kaiyilu/demuxing-animated-webp-rfc-9649-anmf-batch-decoding-avif-in-pure-typescript-without-crashing-323a)
 - [4-Connected Marching Squares, Half-Pixel EDT Drill Clearance & 2D Ceiling CAD Collision Math in TypeScript](https://dev.to/kaiyilu/4-connected-marching-squares-half-pixel-edt-drill-clearance-2d-ceiling-cad-collision-math-in-17ep)
 - [Zero-Dependency Bilingual Vector PDFs (/ToUnicode + 4x Scanlines) & Nonogram Contradiction Proofs in TypeScript](https://dev.to/kaiyilu/zero-dependency-bilingual-vector-pdfs-tounicode-4x-scanlines-nonogram-contradiction-proofs-19e5)
 - [Solving Carpenter 1/16" Tape Rounding and IES Lighting Grids in Vanilla JS](https://dev.to/kaiyilu/solving-carpenter-116-tape-rounding-and-ies-lighting-grids-in-vanilla-js-399o)
