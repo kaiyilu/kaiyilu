@@ -24,6 +24,8 @@ Small, dependency-free reference libraries and interactive field guides document
   31-bit bitmask Nonogram line deduction, mid-game partial-state continuation & cell-by-cell lookahead contradiction proofs, 4-connected Marching Squares (`99.2%` IoU), half-pixel `(2W+1)×(2H+1)` EDT wire-gauge (`#65–#44`) pinhole sealing, `40 px/in` (`304.80 mm`) cut-to-cut calibration, 2D BFS stencil island auto-bridging, and zero-dependency `/ToUnicode` + 1:1 tiled vector PDF math.
 - **[dxf-laser-quote-math](https://github.com/kaiyilu/dxf-laser-quote-math)** · [Field Guide](https://kaiyilu.github.io/dxf-laser-quote-math/)  
   Autodesk DXF group-code `42` `LWPOLYLINE` bulge arc integration, `1/64` Arbitrary Axis (`210/220/230` OCS → WCS) transforms, `2`-core contour pierce counting, and cent-exact laser job-shop quoting.
+- **[webp-anmf-demux](https://github.com/kaiyilu/webp-anmf-demux)** · [Field Guide](https://kaiyilu.github.io/webp-anmf-demux/)  
+  RFC 9649 animated WebP `ANMF` delta-frame demuxer (`2×` coordinate units & standalone `VP8X` `0x10` lossy-alpha frame wrapping), 64 KB ISOBMFF (`ispe`) & RIFF header probe, GIF89a 1-bit edge matting, and WebKit `16.7 MP` single-canvas clamp.
 
 ---
 
